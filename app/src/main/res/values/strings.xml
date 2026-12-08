@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">ClipForge</string>
+    <string name="projects_title">ClipForge Studio</string>
+    <string name="new_project">New Project</string>
+    <string name="import_media">Import Video / Photo</string>
+    <string name="export_video">Export</string>
+    <string name="settings_title">Settings</string>
+    <string name="help_title">Studio Guide &amp; Shortcuts</string>
+    <string name="no_projects_title">Your Studio Canvas Awaits</string>
+    <string name="no_projects_subtitle">Import videos, photos, and music directly from your device. 100% offline, zero watermarks, zero uploads.</string>
+    <string name="speech_unavailable_note">On-device Speech Recognition service is not available on this device. You can add or edit captions manually anytime.</string>
+    <string name="large_file_warning">Large media detected (&gt;500 MB). ClipForge streams frames efficiently, but reverse/export may take longer on mobile hardware.</string>
+</resources>

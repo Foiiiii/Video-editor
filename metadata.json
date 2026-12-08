@@ -1,0 +1,6 @@
+{
+  "name": "ClipForge",
+  "description": "Free, offline-first mobile video editor with multi-track timeline, filters, keyframes, transitions, voice-over, auto-captions, and 1080p MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
